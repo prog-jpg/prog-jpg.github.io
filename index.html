@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo">
+          <h1>Часовая мастерская</h1>
+        </div>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="nav">
+          <ul class="nav-list">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Запись</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="container">
+        <h2>Ваши часы – наша забота</h2>
+        <p>Ремонт, обслуживание и оценка состояния</p>
+        <a href="#contacts" class="cta-btn">Записаться на ремонт</a>
+      </div>
+    </section>
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Наши услуги</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <h3>Ремонт часов</h3>
+              <span class="price">от 1 500 ₽</span>
+            </div>
+            <p>Ремонт механических и кварцевых часов, замена деталей, чистка механизма.</p>
+            <ul>
+              <li>✔ Диагностика</li>
+              <li>✔ Замена деталей</li>
+              <li>✔ Настройка хода</li>
+            </ul>
+            <a href="#contacts" class="service-btn">Записаться</a>
+          </div>
+          <div class="service-card popular">
+            <div class="badge">Популярно</div>
+            <div class="service-header">
+              <h3>Оценка состояния</h3>
+              <span class="price">1 000 ₽</span>
+            </div>
+            <p>Профессиональная диагностика состояния часов с подробной консультацией.</p>
+            <ul>
+              <li>✔ Проверка механизма</li>
+              <li>✔ Оценка износа</li>
+              <li>✔ Рекомендации мастера</li>
+            </ul>
+            <a href="#contacts" class="service-btn">Записаться</a>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <h3>Гарантийное обслуживание</h3>
+              <span class="price">бесплатно</span>
+            </div>
+            <p>Гарантия на все виды работ. Повторная проверка и обслуживание.</p>
+            <ul>
+              <li>✔ Контроль качества</li>
+              <li>✔ Бесплатная корректировка</li>
+              <li>✔ Поддержка клиента</li>
+            </ul>
+            <a href="#contacts" class="service-btn">Записаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <div class="container">
+        <h2>О нашей мастерской</h2>
+        <p>
+          Мы специализируемся на высококачественном ремонте и обслуживании часов. Наша команда
+          состоит из опытных мастеров, которые смогут вернуть жизнь вашим любимым часам. Мы ценим
+          доверие наших клиентов и предоставляем гарантию на все выполненные работы.
+        </p>
+      </div>
+    </section>
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <h2>Отзывы клиентов</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-header">
+              <div class="avatar">И</div>
+              <div>
+                <h4>Ирина К.</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              Отличная мастерская! Быстро и аккуратно починили мои часы, дали гарантию. Очень
+              довольна.
+            </p>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="avatar">С</div>
+              <div>
+                <h4>Сергей П.</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              Профессиональный подход. Провели диагностику, всё подробно объяснили. Рекомендую.
+            </p>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="avatar">А</div>
+              <div>
+                <h4>Алексей М.</h4>
+                <div class="stars">★★★★☆</div>
+              </div>
+            </div>
+            <p class="review-text">
+              Хорошее обслуживание и адекватные цены. Часы снова работают идеально.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacts" class="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="form-wrapper">
+          <form class="contact-form" action="#" method="post">
+            <h3>Записаться на ремонт</h3>
+            <div class="form-group">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Ваше имя" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Комментарий</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Опишите проблему с часами"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="form-btn">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>Часовая мастерская</h4>
+          <p>Профессиональный ремонт и обслуживание часов с гарантией качества.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul class="footer-nav">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Запись</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul class="footer-contacts">
+            <li>📞 +7 (XXX) XXX-XX-XX</li>
+            <li>✉ watchRepair@clock.com</li>
+            <li>📍 ул. Часовая, д. 12</li>
+            <li>⏰ Пн–Сб: 10:00–19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 Часовая мастерская. Все права защищены.</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
